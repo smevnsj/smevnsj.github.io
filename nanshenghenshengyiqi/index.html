@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男生女生一起做视频网站_校园视频创作团队_青年短片合作平台</title>
+<meta name="description" content="男生和女生一起努力做视频网站：讲述校园青年短片团队的协作故事，涵盖选题策划、拍摄分工、剪辑后期与短片展映，分享男女搭档共同创作的真实经验与作品。">
+<meta name="keywords" content="男生和女生一起努力做视频网站,视频创作,短片制作,校园团队,青年影像">
+<meta property="og:title" content="男生和女生一起努力做视频网站｜校园视频创作团队">
+<meta property="og:description" content="一群男生和女生一起努力做视频网站，从选题到剪辑，记录青年短片团队的合作日常与展映活动。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f4e79">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fb5;
+  --brand-soft:#e3eef7;
+  --accent:#e8734a;
+  --accent-soft:#fdeee7;
+  --ink:#16202b;
+  --ink-2:#3b4a57;
+  --muted:#6b7c8a;
+  --line:#d6e0e8;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(22,32,43,.08);
+  --maxw:1120px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.02rem;color:var(--brand);letter-spacing:.3px;}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+}
+.logo span.txt{max-width:15rem;line-height:1.25;}
+nav.main{margin-left:auto;}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:8px;font-size:.92rem;
+  color:var(--ink-2);font-weight:600;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand);}
+nav.main a.active{color:#fff;background:var(--brand);}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  width:44px;height:40px;border-radius:10px;font-size:1.15rem;cursor:pointer;
+}
+@media(max-width:900px){
+  .menu-btn{display:block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 1rem 1rem;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.15rem;}
+  nav.main a{padding:.7rem .8rem;}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(47,127,181,.18),transparent 70%),
+    linear-gradient(180deg,#eef5fa 0%,var(--bg) 100%);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:1.6rem;}.hero{padding:2.2rem 0;}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--accent-soft);color:#a8421c;
+  font-size:.82rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.75rem,4.2vw,2.6rem);line-height:1.28;margin:0 0 1rem;letter-spacing:-.5px;}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:10px;padding:.72rem 1.2rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:#173c5e;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand);}
+.btn-ghost:hover,.btn-ghost:focus{border-color:var(--brand);transform:translateY(-2px);}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem;text-align:center;}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.8rem;color:var(--muted);}
+
+/* sections */
+section{padding:3rem 0;}
+.section-head{max-width:48em;margin-bottom:1.8rem;}
+h2{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .6rem;line-height:1.35;}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem;}
+h3{font-size:1.06rem;margin:0 0 .5rem;line-height:1.4;}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+@media(max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 2px 10px rgba(22,32,43,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9cfdf;}
+.card p{color:var(--ink-2);font-size:.94rem;margin:.4rem 0 0;}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);padding:.16rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+.icon-dot{
+  width:38px;height:38px;border-radius:11px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.7rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip.selected{box-shadow:0 0 0 2px var(--accent) inset;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .9rem;font-size:.9rem;
+  min-width:min(60vw,220px);background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,127,181,.18);}
+.no-result{color:var(--muted);font-size:.92rem;padding:.8rem 0;}
+
+/* works */
+.work{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;}
+.work:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.work img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.work-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.work-body h3{margin:0;font-size:1.02rem;}
+.work-body p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.work-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap;}
+.work-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.34rem .7rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .16s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#a8421c;}
+.mini-btn.liked{background:#ffeef2;border-color:#e06a86;color:#b0234a;}
+
+/* roles timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1rem 1.1rem;
+}
+.timeline li:nth-child(even){border-left-color:var(--accent);}
+.timeline b{color:var(--brand);}
+.timeline p{margin:.3rem 0 0;font-size:.93rem;color:var(--ink-2);}
+
+/* spotlight */
+.spot{
+  display:grid;grid-template-columns:.9fr 1.1fr;gap:1.6rem;align-items:center;
+  background:linear-gradient(135deg,#eaf3fa,#f8fbfd);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.4rem;
+}
+@media(max-width:800px){.spot{grid-template-columns:1fr;}}
+.spot img{border-radius:12px;aspect-ratio:5/4;object-fit:cover;width:100%;}
+.spot h3{font-size:1.15rem;}
+.spot p{color:var(--ink-2);font-size:.95rem;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s ease;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.93rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#1f4e79,#2f7fb5);color:#fff;border-radius:var(--radius);
+  padding:2rem 1.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+@media(max-width:800px){.cta{grid-template-columns:1fr;}}
+.cta h2{color:#fff;}
+.cta p{color:#dcebf7;margin:0 0 1rem;font-size:.95rem;}
+.cta .btn-ghost{background:#fff;border-color:#fff;color:var(--brand);}
+.cta .btn-primary{background:var(--accent);}
+.cta .btn-primary:hover,.cta .btn-primary:focus{background:#cf5c33;}
+
+/* footer */
+footer.site{background:#132c40;color:#c8d8e5;padding:2.4rem 0 1.4rem;margin-top:2rem;}
+footer.site a{color:#c8d8e5;}
+footer.site a:hover,footer.site a:focus{color:#fff;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem;}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:560px){.footer-grid{grid-template-columns:1fr;}}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;font-size:.88rem;}
+footer p{font-size:.88rem;color:#a9c0d3;margin:.4rem 0 0;}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fa8bd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#16202b;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(15,25,35,.55);display:none;place-items:center;padding:1rem;z-index:100;
+}
+.modal.show{display:grid;}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.4rem;
+  max-height:85vh;overflow:auto;box-shadow:var(--shadow);
+}
+.modal-box h3{margin-top:0;}
+.modal-box label{display:block;font-size:.85rem;font-weight:600;margin:.7rem 0 .3rem;color:var(--ink-2);}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;font-size:.9rem;font-family:inherit;
+}
+.modal-box textarea{min-height:92px;resize:vertical;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:60;
+  opacity:0;pointer-events:none;transition:all .25s ease;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:#173c5e;}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="男生和女生一起努力做视频网站 首页">
+      <span class="mark" aria-hidden="true">V</span>
+      <span class="txt">男生女生做视频</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story" class="active">团队故事</a></li>
+        <li><a href="#works" class="active">作品展映</a></li>
+        <li><a href="#roles">分工协作</a></li>
+        <li><a href="#spotlight">本期人物</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">青年影像 · 协作创作现场</span>
+        <h1>男生和女生一起努力做视频网站，把年轻人的故事拍成片</h1>
+        <p class="lead">这是一支由男生和女生共同组建的视频创作小组。我们从一个选题会开始，分工拍摄、轮流剪辑、互相审片，把校园生活、城市夜行与青春友情记录成短片，并上传到自己的视频网站与更多人分享。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">看看我们的作品</a>
+          <a class="btn btn-ghost" href="#join">投稿合作入口</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>68</b><span>在校成员</span></div>
+          <div class="stat"><b>142</b><span>上线短片</span></div>
+          <div class="stat"><b>19</b><span>轮流值班剪辑</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="男生和女生一起在拍摄现场调试摄影机与灯光，为视频网站短片做准备" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>男生和女生一起努力做视频网站，是一个怎样的过程</h2>
+        <p>很多人以为做视频是“一个人扛相机、一个人剪通宵”，但真正做起来才知道，男生和女生一起努力做视频网站，靠的是互补的视角和稳定的分工。我们把每周两次的例会固定下来，用最笨也最有效的方式推进每一个短片。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">01</div>
+          <h3>选题会：先把话说完，再开机</h3>
+          <p>选题会是整个团队的起点。男生和女生轮流做主持人，每个人都要提交一个能落地的短片方向。我们要求每个提案必须回答三个问题：拍谁、为什么现在拍、需要几天。讨论时不许打断，最后用匿名投票选出当月的两部片。很多好点子都是这样被“逼”出来的。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">02</div>
+          <h3>拍摄日：镜头语言由两个人一起定</h3>
+          <p>拍摄当天，摄影与场记由一男一女搭档。一个人负责构图和运镜，另一个人盯场记、保管素材卡并记录镜号。这样搭配的好处是，被拍的人在镜头前不容易紧张，沟通也更自然。我们还会在开拍前用手机拍一段小样，回到剪辑桌前对齐画面节奏。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">03</div>
+          <h3>剪辑审片：互相挑错，不伤感情</h3>
+          <p>剪辑是分歧最多的环节。我们约定：审片时只谈问题，不谈喜好。每条意见都必须指向具体时间码，比如“第2分14秒声音突然变大”。男生和女生轮流担任主剪，另一位做复检。片子过审的标准是：陌生人看完能复述出故事主线和人物关系。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>作品展映：男生和女生一起努力做视频网站的成果</h2>
+        <p>下面的短片都由团队自行策划、拍摄与剪辑完成，题材覆盖校园日常、城市记录、人物访谈与公益短片。你可以按标签筛选，也可以直接搜索关键词，看看我们是怎么把一个个普通的日子变成可被观看的作品。</p>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="校园">校园</button>
+        <button class="chip" data-filter="城市">城市</button>
+        <button class="chip" data-filter="人物">人物</button>
+        <button class="chip" data-filter="公益">公益</button>
+        <div class="search-box">
+          <label style="position:absolute;left:-9999px" for="searchInput">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索片名或关键词…">
+        </div>
+      </div>
+      <div class="no-result" id="noResult" hidden>没有找到匹配的作品，试试换个关键词，或者点“全部”重置筛选。</div>
+
+      <div class="grid-3" id="workGrid">
+        <article class="work" data-cat="校园" data-title="走廊尽头的第七盏灯">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="男生和女生在教学楼走廊里讨论短片分镜，准备拍摄校园题材作品" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">校园</span>
+            <h3>走廊尽头的第七盏灯</h3>
+            <p>六分钟校园短片，讲两个同学在晚自习后一起修复教室坏掉的那盏灯。男女主角由团队新人出演，全程手持拍摄。</p>
+            <div class="work-meta"><span>导演：阿泽</span><span>剪辑：小满</span><span>6:12</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-count="86">♥ 喜欢 86</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="https://example.com/video/corridor-light">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="城市" data-title="夜里十一点的便利店">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="城市夜晚便利店内景，短片团队在拍摄关于加班的城市生活纪录" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">城市</span>
+            <h3>夜里十一点的便利店</h3>
+            <p>跟拍一位夜班店员的两小时。男生负责收音和跟焦，女生负责提问与场记，最终剪成一段安静的城市夜行记录。</p>
+            <div class="work-meta"><span>导演：林一</span><span>剪辑：陈澈</span><span>9:40</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-count="134">♥ 喜欢 134</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="https://example.com/video/convenience-store">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="人物" data-title="她说她要做一只木鸟">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="青年手艺人面对镜头讲述创作故事，访谈短片的拍摄现场" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">人物</span>
+            <h3>她说她要做一只木鸟</h3>
+            <p>访谈短片，记录一名木工爱好者的午后。团队采用双机位，一个人问问题，一个人管构图，把对话留得很完整。</p>
+            <div class="work-meta"><span>导演：周周</span><span>剪辑：阿泽</span><span>7:55</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-count="72">♥ 喜欢 72</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="https://example.com/video/wooden-bird">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="公益" data-title="把旧书送到山里">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="团队整理捐赠旧书的画面，用于公益短片拍摄素材" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">公益</span>
+            <h3>把旧书送到山里</h3>
+            <p>一次周末公益行动的纪录片。男生女生一起搬书、打包、跟车，镜头里没有旁白，只有现场声和真实的对话。</p>
+            <div class="work-meta"><span>导演：小满</span><span>剪辑：林一</span><span>11:20</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-count="98">♥ 喜欢 98</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="https://example.com/video/old-books">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="校园" data-title="天台上的天气预报">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=70" alt="校园天台上的年轻创作者面对云层记录天气，拍摄短片的一个镜头" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">校园</span>
+            <h3>天台上的天气预报</h3>
+            <p>用三个傍晚记录同一片天空。团队约定不补拍，只用自然光线，男生剪画面，女生配旁白，节奏轻快。</p>
+            <div class="work-meta"><span>导演：陈澈</span><span>剪辑：周周</span><span>4:30</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-count="56">♥ 喜欢 56</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="https://example.com/video/rooftop-weather">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="城市" data-title="末班地铁的座位">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=70" alt="地铁车厢内的通勤乘客，城市题材短片记录晚归人群" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">城市</span>
+            <h3>末班地铁的座位</h3>
+            <p>在末班地铁上随机采访十位乘客，问他们今天最想记住的一件小事。男生搭话，女生递话筒，收尾很温柔。</p>
+            <div class="work-meta"><span>导演：阿泽</span><span>剪辑：小满</span><span>8:05</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-count="121">♥ 喜欢 121</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="https://example.com/video/last-subway">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="roles">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>分工协作：一个视频网站团队如何长期运转</h2>
+        <p>男生和女生一起努力做视频网站，最重要的不是谁更会拍，而是岗位清晰、交接顺畅。我们把团队拆成六个固定岗位，每两个月轮换一次，让每个人都能站到不同的位置上看问题。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <ol class="timeline">
+            <li><b>策划与编剧</b><p>负责选题池、脚本结构和拍摄提纲。男生和女生各出一版，最后合成一份可执行的通告单，减少现场返工。</p></li>
+            <li><b>导演与副导</b><p>导演现场统筹节奏，副导负责时间控制和演员沟通。两人必须提前对好分镜，避免现场临时改戏。</p></li>
+            <li><b>摄影与灯光</b><p>摄影决定机位与运镜，灯光负责最基本的三点布光。团队坚持“一台机器也能拍完”的原则，先把内容做扎实。</p></li>
+          </ol>
+        </div>
+        <div>
+          <ol class="timeline">
+            <li><b>录音与场记</b><p>录音师盯环境音与对白清晰度，场记记录镜号、时长与可用条目。这是后期能否顺利拼接的关键。</p></li>
+            <li><b>剪辑与调色</b><p>剪辑先出粗剪，再由另一位成员做复检。调色统一在同一条时间线上完成，保证整支片子的视觉一致性。</p></li>
+            <li><b>运营与字幕</b><p>负责封面、标题、字幕校对与上线排期。男生女生一起核对错别字，确认标题不夸张、不误导观众。</p></li>
+          </ol>
+        </div>
+      </div>
+      <div class="card" style="margin-top:1.4rem;">
+        <h3>我们怎么保证每个新手都能上手</h3>
+        <p>新人加入后，先跟拍两次，再做一次辅助剪辑，第三次才独立承担岗位。团队里男生和女生互为带教，遇到不会的操作就录屏讲解。我们相信，做视频网站不是天赋竞赛，而是靠一次次练习把流程跑熟。过去一年，有十四位新人从零基础做到了独立成片，最长的一条片子前后返工了七次，最终仍然按时上线。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="spotlight" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>本期人物：男生和女生一起努力做视频网站的背后</h2>
+        <p>每周我们都会记录一位成员的工作片段，看看镜头外的人在做什么。本期主角是摄影组的两位搭档，他们一起完成了九部短片。</p>
+      </div>
+      <div class="spot">
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=70" alt="女生摄影师与男生摄影助理一起查看相机画面，讨论视频网站短片的拍摄方案" loading="lazy" width="800" height="640">
+        <div>
+          <h3>“镜头前的人放松了，画面才有生活感”</h3>
+          <p>摄影组的阿泽和小满搭档已经一年半。阿泽喜欢提前踩点，小满擅长临场沟通。他们习惯在开拍前十分钟站到同一个位置看一遍场景，确认光线走向和人物的行走路线。小满说，很多受访者一开始会盯着镜头看，这时阿泽会退后半步，把机器压低，由她先聊几句家常，等对方忘记摄影机存在再正式开机。</p>
+          <p>他们也曾因为一个镜头争到脸红。一次短片里，阿泽坚持保留一段三秒的空镜，小满认为节奏拖沓。最后的解决办法是把两个版本都交给审片会，由大家投票。结果留下了两秒。阿泽后来说，那次之后他明白，做视频网站不是证明谁更懂电影，而是让成片更好看。两位搭档至今仍保持一个习惯：每次上线后回看弹幕，把观众指出的问题记进共享文档，下一条短片不再犯。</p>
+          <div class="work-actions" style="padding-top:.2rem;">
+            <button class="mini-btn" id="authorBtn">查看成员信息</button>
+            <button class="mini-btn copy" data-link="https://example.com/team/spotlight">复制本期链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见疑问：关于男生和女生一起努力做视频网站的十个回答</h2>
+        <p>这些问题来自报名表和线下活动，整理出来供新朋友参考。点开每一条可以看到完整回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全不会剪辑可以加入吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以。团队有固定的新手流程：先跟拍两次熟悉现场，再在带教成员陪同下完成一次粗剪，最后独立剪一条两分钟内的短片。剪辑软件以免费开源工具为主，学习成本低。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">男生和女生一起做片子，会不会因为分工吵架？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">会争论，但很少吵架。我们的规则是把意见落到时间码和具体镜头上，不做人身评价。分歧大的镜头会做两个版本拿到审片会投票，结果出来就执行。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍一条短片大概需要多久？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">从选题到上线通常两到三周。第一周选题和脚本，第二周拍摄，第三周剪辑与审片。时长控制在十分钟以内，方便观众完播。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">需要自己准备设备吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">不需要。团队有公共器材库，包括相机、三脚架、领夹麦和补光灯。借用需要登记并按时归还，损坏按约定流程处理。手机同样能参与拍摄，我们更看重内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品可以上传到哪些平台？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">团队作品会同步发布在自建视频网站上，并按片方意愿分发到其他视频平台。所有素材的授权范围在开拍前由导演与受访者确认，涉及肖像的部分会保留书面记录。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在校外的业余时间也能参与吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以。我们把工作拆成小块，拍摄集中在周末，剪辑与字幕可以在工作日晚上远程完成。只要能在共享文档里同步进度，就不影响日常安排。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入我们：一起把好故事拍出来</h2>
+          <p>无论你擅长写脚本、扛机器、剪片子，还是只想安静地做场记，这里都有位置。男生和女生一起努力做视频网站，缺的从来不是设备，而是愿意认真对待每一条片子的人。填写报名信息，我们会在三个工作日内回复。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="submitBtn">填写投稿与合作信息</button>
+            <a class="btn btn-ghost" href="#works">先看作品再决定</a>
+          </div>
+        </div>
+        <div class="card" style="color:var(--ink);">
+          <h3>近期安排</h3>
+          <p>12月6日　冬季短片选题会（线上）<br>
+          12月13日　夜间拍摄实地演练<br>
+          12月20日　季度展映与观众交流会<br>
+          1月3日　新人带教公开课</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>男生和女生一起努力做视频网站</h4>
+        <p>一支由青年学生与业余影像爱好者组成的创作团队，坚持原创、尊重受访者、认真对待每一条短片。我们用镜头记录身边的小事，用合作完成从选题到上线的完整流程。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#story">团队故事</a></li>
+          <li><a href="#works">作品展映</a></li>
+          <li><a href="#roles">分工协作</a></li>
+          <li><a href="#spotlight">本期人物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">投稿合作</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">新人带教</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：team@videostory.example</li>
+          <li>展映地点：青年影像工作室</li>
+          <li>开放时间：工作日 18:00–21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 男生和女生一起努力做视频网站 · 青年短片创作团队</span>
+      <span>原创内容，转载请注明来源</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿与合作信息</h3>
+    <p style="font-size:.9rem;color:var(--ink-2);margin-top:0;">请留下你的想法，我们会安排一位成员与你联系。所有信息仅用于团队内部分工沟通。</p>
+    <label for="mName">称呼</label>
+    <input id="mName" type="text" placeholder="怎么称呼你">
+    <label for="mSkill">擅长方向</label>
+    <input id="mSkill" type="text" placeholder="例如：脚本、摄影、剪辑、场记">
+    <label for="mMsg">想聊的内容</label>
+    <textarea id="mMsg" placeholder="想拍什么题材、什么时间方便参与…"></textarea>
+    <div class="modal-actions">
+      <button class="mini-btn" id="modalCancel">取消</button>
+      <button class="btn btn-primary" id="modalSend" style="padding:.55rem 1rem;font-size:.9rem;">提交</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"男生和女生一起努力做视频网站",
+  "alternateName":"青年短片创作团队",
+  "description":"由男生和女生共同组建的视频创作团队，制作并发布校园、城市、人物与公益题材短片。",
+  "url":"https://example.com/",
+  "email":"team@videostory.example",
+  "foundingDate":"2025-03-01",
+  "areaServed":"中国大陆",
+  "sameAs":["https://example.com/team"],
+  "knowsAbout":["短片制作","视频剪辑","青年影像","团队协作"]
+}
+</script>
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var menuBtn=document.getElementById('menuBtn');
+  var mainNav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='☰';
+      document.querySelectorAll('nav.main a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* filter + search */
+  var chips=document.querySelectorAll('#filterBar .chip');
+  var works=Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+  var searchInput=document.getElementById('searchInput');
+  var noResult=document.getElementById('noResult');
+  var currentFilter='all';
+
+  function applyFilters(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    works.forEach(function(w){
+      var cat=w.getAttribute('data-cat');
+      var title=(w.getAttribute('data-title')||'').toLowerCase();
+      var text=w.textContent.toLowerCase();
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchKw=(kw===''||title.indexOf(kw)>-1||text.indexOf(kw)>-1);
+      var show=matchCat&&matchKw;
+      w.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    noResult.hidden=shown>0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input',applyFilters);
+
+  /* like / fav */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10);
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var n=liked?base+1:base;
+      btn.textContent=(liked?'♥ 已喜欢 ':'♥ 喜欢 ')+n;
+    });
+  });
+  document.querySelectorAll('.mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.mini-btn.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var link=btn.getAttribute('data-link')||location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制');});
+      }else{
+        toast('链接：'+link);
+      }
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* modal */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=modal.querySelector('.modal-box p');
+  function openModal(title,body){
+    modalTitle.textContent=title;
+    modalBody.textContent=body;
+    modal.classList.add('show');
+  }
+  function closeModal(){modal.classList.remove('show');}
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿与合作信息','请留下你的想法，我们会安排一位成员与你联系。所有信息仅用于团队内部分工沟通。');
+  });
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    openModal('成员信息 · 摄影组','阿泽：负责摄影与后期调色，入组一年半，参与九部短片。小满：负责场记与受访者沟通，擅长临场收音，同期加入团队。');
+  });
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  document.getElementById('modalSend').addEventListener('click',function(){
+    closeModal();
+    toast('已收到，我们会尽快与你联系');
+  });
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420)toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
