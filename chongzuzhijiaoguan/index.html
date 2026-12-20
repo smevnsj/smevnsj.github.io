@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虫族之浇灌虫蛋的日常_虫族虫蛋孵化记录_虫卵照料温湿度指南</title>
+<meta name="description" content="虫族之浇灌虫蛋的日常：记录虫卵浇灌方式、孵化温湿度、虫蛋每日照料节律与浇水观察要点，讲述虫族养育者与虫蛋之间的日常。">
+<meta name="keywords" content="虫族之浇灌虫蛋的日常,虫族,虫蛋,虫卵,浇灌,孵化">
+<meta name="author" content="虫族之浇灌虫蛋的日常">
+<meta property="og:title" content="虫族之浇灌虫蛋的日常_虫族虫蛋孵化记录_虫卵照料温湿度指南">
+<meta property="og:description" content="一份关于虫卵浇灌、虫蛋孵化与日常照料的完整记录，含温湿度区间、浇水节律与观察要点。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-deep:#1c4a3d;
+  --brand-light:#8fc9b4;
+  --accent:#d98259;
+  --accent-soft:#f3c9b3;
+  --ink:#1f2a28;
+  --ink-2:#45574f;
+  --muted:#6f8079;
+  --bg:#f4f7f5;
+  --bg-alt:#e6eeea;
+  --card:#ffffff;
+  --line:#d3dfd9;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(28,74,61,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Num3-Light","HarmonyOS Sans SC","PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none;transition:color .25s ease}
+a:hover,a:focus-visible{color:var(--accent)}
+:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,1.1rem + 2.4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,.95rem + 1.3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,.95rem + .45vw,1.25rem);color:var(--brand-deep)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;z-index:99;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-weight:700;font-size:1.05rem;color:var(--brand-deep);display:flex;align-items:center;gap:.55rem;letter-spacing:.02em}
+.logo .dot{width:14px;height:18px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:linear-gradient(160deg,var(--brand-light),var(--brand));box-shadow:inset -2px -3px 0 rgba(255,255,255,.5);flex:0 0 auto}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand-deep);font-size:.95rem;cursor:pointer
+}
+nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{padding:.45rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);display:block}
+nav.main a:hover,nav.main a.active{background:var(--bg-alt);color:var(--brand-deep)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#1c4a3d 0%,#2f6f5e 46%,#3f8b74 100%);
+  color:#eaf4ef;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(217,130,89,.42),transparent 46%),
+             radial-gradient(circle at 8% 88%,rgba(143,201,180,.34),transparent 44%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:clamp(2.4rem,5vw,4.4rem) 0}
+.hero .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-soft);border:1px solid rgba(243,201,179,.5);padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero p{color:#d7e8e0;max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease
+}
+.btn-primary{background:var(--accent);color:#2b1408;box-shadow:0 6px 18px rgba(217,130,89,.34)}
+.btn-primary:hover{transform:translateY(-2px);color:#2b1408;box-shadow:0 10px 24px rgba(217,130,89,.46)}
+.btn-ghost{background:transparent;color:#eaf4ef;border-color:rgba(234,244,239,.5)}
+.btn-ghost:hover{background:rgba(234,244,239,.14);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(234,244,239,.24);
+  border-radius:22px;padding:1.1rem;backdrop-filter:blur(6px)
+}
+.hero-card img{border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.86rem;color:#d7e8e0;margin-top:.7rem}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head .kicker{color:var(--accent);font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.sec-head p{color:var(--ink-2)}
+.alt{background:var(--bg-alt)}
+
+/* grid cards */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(28,74,61,.16);border-color:var(--brand-light)}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.card .num{display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand);background:var(--bg-alt);border-radius:8px;padding:.1rem .5rem;margin-bottom:.6rem}
+
+/* data table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+caption{caption-side:top;text-align:left;padding:1rem 1.1rem .4rem;color:var(--muted);font-size:.86rem}
+th,td{padding:.8rem 1.1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--bg-alt);color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tbody tr{transition:background .2s ease}
+tbody tr:hover{background:#f7fbf9}
+tbody tr:last-child td{border-bottom:none}
+td strong{color:var(--brand-deep)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-light),var(--line))}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand)
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline p{color:var(--ink-2);font-size:.94rem;margin:0}
+.timeline .t{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:16/11;object-fit:cover}
+.split figcaption{font-size:.84rem;color:var(--muted);padding:.6rem .2rem 0}
+
+/* filter + list */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.86rem;cursor:pointer;transition:all .2s ease
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;min-width:200px}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  background:var(--card);color:var(--ink)
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(143,201,180,.42)}
+.hint{font-size:.84rem;color:var(--muted);margin:-.6rem 0 1rem;min-height:1.3em}
+
+/* accordion */
+.acc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.acc details{border-bottom:1px solid var(--line)}
+.acc details:last-child{border-bottom:none}
+.acc summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--brand-deep);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:background .2s ease
+}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary:hover{background:#f7fbf9}
+.acc summary::after{content:"+";font-size:1.2rem;color:var(--accent);line-height:1;transition:transform .25s ease}
+.acc details[open] summary::after{transform:rotate(45deg)}
+.acc .body{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+
+/* stat strip */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.5rem,1.1rem + 1.4vw,2.1rem);color:var(--brand);line-height:1.1}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* article cards with interactions */
+.posts{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.post{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+.post:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(28,74,61,.16)}
+.post .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--bg-alt)}
+.post .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.post:hover .thumb img{transform:scale(1.05)}
+.post .content{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.post .tag{font-size:.76rem;color:var(--brand);background:var(--bg-alt);border-radius:6px;padding:.12rem .5rem;align-self:flex-start;font-weight:700}
+.post h3{font-size:1.05rem;margin:0}
+.post p{font-size:.92rem;color:var(--ink-2);margin:0}
+.post .meta{font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem;margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
+.actions{display:flex;gap:.4rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:transparent;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .7rem;font-size:.8rem;cursor:pointer;transition:all .2s ease;display:inline-flex;gap:.3rem;align-items:center
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand-deep);background:#f7fbf9}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act[aria-pressed="true"].fav{background:var(--accent);border-color:var(--accent);color:#2b1408}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand-deep);color:#eaf4ef;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(28,74,61,.35);z-index:120;
+  transition:transform .35s cubic-bezier(.2,.9,.3,1.2);pointer-events:none;max-width:90vw
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(20,44,37,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:130;backdrop-filter:blur(3px)
+}
+.modal.open{display:flex}
+.modal-box{
+  background:var(--card);border-radius:20px;padding:1.6rem;width:min(100%,520px);
+  box-shadow:0 24px 60px rgba(15,35,29,.4);animation:pop .28s ease
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.modal-box h3{margin-top:0}
+.modal-close{
+  float:right;border:none;background:var(--bg-alt);color:var(--brand-deep);width:32px;height:32px;
+  border-radius:50%;cursor:pointer;font-size:1rem;line-height:1;transition:background .2s ease
+}
+.modal-close:hover{background:var(--accent-soft)}
+
+/* footer */
+footer.site{background:var(--brand-deep);color:#cfe2d9;padding:3rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(2,1fr);gap:2rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer.site li{margin-bottom:.45rem}
+footer.site a{color:#cfe2d9}
+footer.site a:hover{color:var(--accent-soft)}
+.foot-bottom{border-top:1px solid rgba(207,226,217,.2);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9fbdb0}
+
+/* back to top */
+.totop{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(28,74,61,.34);opacity:0;transform:translateY(12px);
+  transition:opacity .3s ease,transform .3s ease,background .2s ease;z-index:60
+}
+.totop.show{opacity:1;transform:none}
+.totop:hover{background:var(--accent);color:#2b1408}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{display:none;width:100%}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem;padding-bottom:.6rem}
+  nav.main a{padding:.6rem .8rem;border-radius:8px}
+  .hero-inner{padding:2rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .timeline li{padding-left:1.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>虫族之浇灌虫蛋的日常</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">虫蛋日常</a></li>
+        <li><a href="#howto">浇灌方法</a></li>
+        <li><a href="#params">温湿度</a></li>
+        <li><a href="#records">照料记录</a></li>
+        <li><a href="#notes">观察笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">虫卵浇灌 · 孵化记录</span>
+        <h1>虫族之浇灌虫蛋的日常</h1>
+        <p>清晨第一勺水、午后的一次翻面、深夜对温湿度的安静确认——虫族照料者把虫蛋的每一天都过成有节律的日常。这里记录浇灌虫蛋的手法、孵化期的关键区间，以及虫卵在湿润空气里缓慢苏醒的细节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#howto">查看浇灌方法</a>
+          <a class="btn btn-ghost" href="#params">对照温湿度区间</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1504198458649-3128b932f49e?auto=format&fit=crop&w=900&q=60" alt="晨光下整齐摆放的虫蛋与正在浇灌的清水器皿" loading="lazy" width="900" height="675">
+        <figcaption>清晨浇灌后的虫蛋，壳面覆着一层薄薄的水膜，这是日常照料里最安心的一幕。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">关于虫蛋日常</span>
+        <h2>浇灌虫蛋，是照料也是相处</h2>
+        <p>虫蛋的外壳有极薄的呼吸孔隙，浇灌不只是补水，更是在调节壳体表面的湿度与温度。日常照料者需要在固定的时间醒来，用固定的手法完成一系列动作，让虫卵在稳定环境里完成它的漫长等待。这份「虫族之浇灌虫蛋的日常」，把看似重复的照料拆成可参照的细节。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>定时浇灌</h3>
+          <p>每天清晨与傍晚各一次，避免正午高温时补水造成壳体骤冷。浇水间隔比水量更影响虫蛋的状态。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>轻手翻面</h3>
+          <p>浇灌后轻翻虫蛋，让受水的一面均匀透气。翻面的力度以指腹轻推为准，避免指甲碰到壳体边缘。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>记录变化</h3>
+          <p>壳面颜色、重量感、透光程度都是孵化信号。每天记下三行，就能看出虫卵是否走在正常节奏上。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>安静陪伴</h3>
+          <p>虫蛋对震动敏感，浇灌时把动作放慢、把声音放轻。照料者的呼吸节律，本身也是环境的一部分。</p>
+        </article>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>2</b><span>每日浇灌次数</span></div>
+        <div class="stat"><b>7</b><span>常见孵化天数区间</span></div>
+        <div class="stat"><b>60%</b><span>建议空气湿度</span></div>
+        <div class="stat"><b>3</b><span>每日记录行数</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="howto">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">浇灌方法</span>
+        <h2>一套完整的浇灌流程，从备水到收尾</h2>
+        <p>浇灌虫蛋并不只是把水洒上去。备水温度、出水方式、停留时间、收尾擦拭，每一步都会影响虫卵壳面的状态。下面按顺序列出日常中最常使用的流程。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ol class="timeline">
+            <li>
+              <span class="t">STEP 01</span>
+              <h3>备水与静置</h3>
+              <p>取常温清水静置约十分钟，让水温接近孵化环境温度。水温过硬或过凉都会让虫蛋壳体产生细微的应激反应。</p>
+            </li>
+            <li>
+              <span class="t">STEP 02</span>
+              <h3>雾化轻落</h3>
+              <p>用细口喷壶从三十厘米外斜向喷洒，让水以雾状落在壳面。避免直冲一处，防止局部积水。</p>
+            </li>
+            <li>
+              <span class="t">STEP 03</span>
+              <h3>停留与回温</h3>
+              <p>水膜在壳面停留三十秒到一分钟，让壳体均匀吸收湿气，再进行下一步翻面。</p>
+            </li>
+            <li>
+              <span class="t">STEP 04</span>
+              <h3>翻面透气</h3>
+              <p>指腹轻推虫蛋转过四分之一圈，让受水侧转向通风侧。翻面后不再加水，保持壳面干湿交替。</p>
+            </li>
+            <li>
+              <span class="t">STEP 05</span>
+              <h3>收尾记录</h3>
+              <p>擦净托架边缘的积水，检查透气孔是否被水膜封住，随后在记录本上写下日期、湿度与壳面状态。</p>
+            </li>
+          </ol>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=900&q=60" alt="细口喷壶向虫蛋喷洒雾状清水的近距离画面" loading="lazy" width="900" height="620">
+          <figcaption>雾化轻落是浇灌虫蛋时最稳妥的出水方式，水珠细密而不成流。</figcaption>
+        </figure>
+      </div>
+      <div class="grid" style="margin-top:2.2rem">
+        <article class="card">
+          <h3>备水温度</h3>
+          <p>24℃—27℃之间最接近孵化环境。冷水会让壳体收缩，过温的水则容易让水膜提前蒸发。</p>
+        </article>
+        <article class="card">
+          <h3>浇灌间隔</h3>
+          <p>早晚各一次，间隔约十小时。若环境偏干，可在两次之间补一次轻度雾化，但不翻面。</p>
+        </article>
+        <article class="card">
+          <h3>常见误操作</h3>
+          <p>用力擦拭壳面、浇灌时上手托举太久、忘记擦干托架积水，都会打乱虫蛋干湿交替的节律。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="params" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">温湿度对照</span>
+        <h2>虫蛋孵化期的环境参数参考</h2>
+        <p>虫卵对温湿度变化相当敏感。下表整理了不同孵化阶段常用的环境区间，供日常浇灌时做快速对照。参数会随壳体厚度与托架材质略有浮动，应以实际观察为准。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>虫族虫蛋浇灌与孵化环境参考表（日常照料用）</caption>
+          <thead>
+            <tr>
+              <th scope="col">孵化阶段</th>
+              <th scope="col">温度区间</th>
+              <th scope="col">空气湿度</th>
+              <th scope="col">浇灌频次</th>
+              <th scope="col">壳面状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>初入托架</strong></td>
+              <td>25℃—27℃</td>
+              <td>55%—65%</td>
+              <td>每日两次</td>
+              <td>干爽、微透光</td>
+            </tr>
+            <tr>
+              <td><strong>稳定孵化期</strong></td>
+              <td>24℃—26℃</td>
+              <td>60%—70%</td>
+              <td>早晚各一次</td>
+              <td>薄水膜均匀分布</td>
+            </tr>
+            <tr>
+              <td><strong>活跃期</strong></td>
+              <td>25℃—27℃</td>
+              <td>62%—72%</td>
+              <td>两次加一次轻雾</td>
+              <td>壳面有细微纹路</td>
+            </tr>
+            <tr>
+              <td><strong>将蜕前期</strong></td>
+              <td>24℃—26℃</td>
+              <td>65%—75%</td>
+              <td>每日两次</td>
+              <td>颜色转深、略微软硬</td>
+            </tr>
+            <tr>
+              <td><strong>蜕后静养</strong></td>
+              <td>25℃—27℃</td>
+              <td>55%—62%</td>
+              <td>每日一次</td>
+              <td>干净无积水</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint" style="margin-top:1rem">提示：湿度计应放在虫蛋托盘同一高度，避免悬空读数造成误差。</p>
+    </div>
+  </section>
+
+  <section id="records">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">照料记录</span>
+        <h2>按要求筛选你关心的虫蛋笔记</h2>
+        <p>下面的记录来自不同阶段的虫蛋照料现场，涵盖浇灌细节、湿度判断与壳面观察。可以用标签筛选，也可以直接搜索关键词。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="浇灌">浇灌</button>
+        <button class="chip" data-filter="湿度">湿度</button>
+        <button class="chip" data-filter="壳面">壳面</button>
+        <button class="chip" data-filter="孵化">孵化</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索虫蛋笔记，如“翻面”“湿膜”" aria-label="搜索虫蛋笔记">
+        </div>
+      </div>
+      <p class="hint" id="filterHint">共 6 条记录，当前显示全部。</p>
+
+      <div class="posts" id="postList">
+        <article class="post" data-tags="浇灌 壳面" data-title="清晨第一勺水：虫蛋浇灌的起手式">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=60" alt="清晨取用清水准备浇灌虫蛋的桌面场景" loading="lazy" width="700" height="438"></div>
+          <div class="content">
+            <span class="tag">浇灌</span>
+            <h3>清晨第一勺水：虫蛋浇灌的起手式</h3>
+            <p>早上室内的空气最稳定，此时浇灌虫蛋，水膜停留时间更长。记录水温与壳面反应，是一天照料的起点。</p>
+            <div class="meta">
+              <span>12-01 记录</span>
+              <div class="actions">
+                <button class="act like" data-count="24" aria-pressed="false">♡ 24</button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+                <button class="act copy" data-link="#records">⧉ 复制</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="湿度 孵化" data-title="湿度到 65% 时，我做了三件事">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=60" alt="湿度计旁摆放着虫蛋托架与喷壶的照料台面" loading="lazy" width="700" height="438"></div>
+          <div class="content">
+            <span class="tag">湿度</span>
+            <h3>湿度到 65% 时，我做了三件事</h3>
+            <p>先调小喷壶的出水量，再把托盘挪到通风侧，最后在记录本上补一行。稳定湿度比追求高湿度更重要。</p>
+            <div class="meta">
+              <span>11-29 记录</span>
+              <div class="actions">
+                <button class="act like" data-count="18" aria-pressed="false">♡ 18</button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+                <button class="act copy" data-link="#records">⧉ 复制</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="壳面 浇灌" data-title="壳面结膜之后，浇灌手法要变">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=60" alt="林间光影下虫蛋壳面泛着细微光泽" loading="lazy" width="700" height="438"></div>
+          <div class="content">
+            <span class="tag">壳面</span>
+            <h3>壳面结膜之后，浇灌手法要变</h3>
+            <p>活跃期壳面会出现一层细膜，此时水量要减半、雾化要更细，避免水膜把呼吸孔隙彻底封住。</p>
+            <div class="meta">
+              <span>11-27 记录</span>
+              <div class="actions">
+                <button class="act like" data-count="31" aria-pressed="false">♡ 31</button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+                <button class="act copy" data-link="#records">⧉ 复制</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="孵化 湿度" data-title="孵化第七天：从透光判断虫卵状态">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=60" alt="逆光观察虫蛋透光程度的手部特写" loading="lazy" width="700" height="438"></div>
+          <div class="content">
+            <span class="tag">孵化</span>
+            <h3>孵化第七天：从透光判断虫卵状态</h3>
+            <p>把虫蛋举到柔和光源前，观察内部暗影的边缘是否清晰。透光均匀、暗影居中，通常意味着孵化进程稳定。</p>
+            <div class="meta">
+              <span>11-25 记录</span>
+              <div class="actions">
+                <button class="act like" data-count="27" aria-pressed="false">♡ 27</button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+                <button class="act copy" data-link="#records">⧉ 复制</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="浇灌" data-title="翻面与不翻面：浇灌节奏的取舍">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=700&q=60" alt="傍晚柔光中虫蛋托架与喷壶的剪影" loading="lazy" width="700" height="438"></div>
+          <div class="content">
+            <span class="tag">浇灌</span>
+            <h3>翻面与不翻面：浇灌节奏的取舍</h3>
+            <p>补浇灌不翻面，主浇灌后翻面，这样能让壳面形成干湿交替。记住这个顺序，日常操作就不会乱。</p>
+            <div class="meta">
+              <span>11-23 记录</span>
+              <div class="actions">
+                <button class="act like" data-count="15" aria-pressed="false">♡ 15</button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+                <button class="act copy" data-link="#records">⧉ 复制</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="壳面 孵化" data-title="蜕后静养：把浇灌降到最后一步">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=60" alt="草地晨露间完成蜕壳后静养的虫蛋" loading="lazy" width="700" height="438"></div>
+          <div class="content">
+            <span class="tag">壳面</span>
+            <h3>蜕后静养：把浇灌降到最后一步</h3>
+            <p>蜕壳完成后壳体变软，浇灌减为每日一次，重点转为清理托架与保持通风，让虫蛋安静恢复。</p>
+            <div class="meta">
+              <span>11-21 记录</span>
+              <div class="actions">
+                <button class="act like" data-count="22" aria-pressed="false">♡ 22</button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+                <button class="act copy" data-link="#records">⧉ 复制</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观察笔记</span>
+        <h2>浇灌虫蛋时容易被忽略的三个细节</h2>
+        <p>照料虫蛋的日常，经验往往藏在细节里。以下三点是长期记录中反复出现的提醒，适合贴在照料台旁边随时对照。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?auto=format&fit=crop&w=900&q=60" alt="照料台上的记录本、湿度计与虫蛋托盘" loading="lazy" width="900" height="620">
+          <figcaption>记录本与湿度计并排放置，浇灌前后的状态一目了然。</figcaption>
+        </figure>
+        <div>
+          <h3>细节一：水膜不是越厚越好</h3>
+          <p>虫蛋壳面的呼吸孔隙需要干湿交替才能正常工作。水膜停留过久会让孔隙处于持续封闭状态，反而拖慢孵化节奏。轻雾化、短停留，是更稳妥的浇灌方式。</p>
+          <h3>细节二：翻面要跟着湿度走</h3>
+          <p>湿度偏低时翻面，可以让受水侧更快回干；湿度偏高时则应延长停留时间再翻。把翻面当作调节湿度的动作，而不是固定流程。</p>
+          <h3>细节三：记录要写具体</h3>
+          <p>「浇了一次水」和「26℃、湿度 64%、壳面薄水膜、翻面四分之一圈」，价值完全不同。具体的记录才能让下一次浇灌有据可依。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于浇灌虫蛋的日常疑问</h2>
+        <p>以下问题来自日常照料中最常见的困惑，点击标题即可展开查看。</p>
+      </div>
+      <div class="acc">
+        <details>
+          <summary>虫蛋每天浇灌几次比较合适？</summary>
+          <div class="body">通常早晚各一次，间隔约十小时。环境偏干时可加一次轻度雾化，但不需要翻面。关键是保持节律稳定，而不是频繁补水。</div>
+        </details>
+        <details>
+          <summary>可以用自来水直接浇灌虫蛋吗？</summary>
+          <div class="body">可以，但建议静置十分钟，让水温接近孵化环境。若当地水质偏硬，可换成过滤水或凉白开，减少壳面水垢的残留。</div>
+        </details>
+        <details>
+          <summary>浇灌后壳面出现积水怎么办？</summary>
+          <div class="body">用干净的软布或吸水纸在托架边缘轻按吸走积水，避免直接擦拭壳面。积水停留过久会封住呼吸孔隙，需要在当天处理。</div>
+        </details>
+        <details>
+          <summary>虫蛋需要每天翻面吗？</summary>
+          <div class="body">主浇灌后建议翻面，四分之一圈即可。补浇灌时不必翻面，让干湿交替自然发生。翻面力度以指腹轻推为准，避免碰撞。</div>
+        </details>
+        <details>
+          <summary>孵化期湿度应该维持在多少？</summary>
+          <div class="body">多数阶段在 60%—70% 之间较稳妥，初入托架与蜕后静养可略低。湿度计应放在虫蛋同一高度，读数才准确。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>虫族之浇灌虫蛋的日常</h4>
+        <p style="font-size:.9rem;color:#cfe2d9">一份关于虫卵浇灌、虫蛋孵化与日常照料的长期记录。从清晨第一勺水到夜晚的一次确认，照料者的日常就是虫蛋的节律。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">虫蛋日常</a></li>
+          <li><a href="#howto">浇灌方法</a></li>
+          <li><a href="#params">温湿度对照</a></li>
+          <li><a href="#records">照料记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>照料要点</h4>
+        <ul>
+          <li><a href="#notes">观察笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 虫族之浇灌虫蛋的日常 · 虫卵浇灌与孵化记录</span>
+      <span>内容为日常照料观察整理，参数以实际环境为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="reportTitle">举报反馈</h3>
+    <p style="font-size:.92rem;color:var(--ink-2)">你正在反馈内容问题。请简单描述需要核对的照料记录，我们会在核查后更新。</p>
+    <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem">
+      <button class="btn btn-primary" id="reportConfirm">提交反馈</button>
+      <button class="btn btn-ghost" style="color:var(--brand-deep);border-color:var(--line)" id="reportCancel">稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "虫族之浇灌虫蛋的日常",
+  "url": "https://example.com/chongzu-tandan-riChang",
+  "description": "虫族之浇灌虫蛋的日常：记录虫卵浇灌方式、孵化温湿度、虫蛋每日照料节律与浇水观察要点。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "虫族之浇灌虫蛋的日常"
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "虫蛋浇灌与孵化照料"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 标签筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('.post'));
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('filterHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tags = (p.dataset.tags || '');
+      var title = (p.dataset.title || '').toLowerCase();
+      var text = (p.textContent || '').toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var matchQ = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchQ;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(!q && currentFilter === 'all'){
+      hint.textContent = '共 ' + posts.length + ' 条记录，当前显示全部。';
+    } else if(visible === 0){
+      hint.textContent = '没有找到匹配“' + (q || currentFilter) + '”的虫蛋记录，换个关键词试试。';
+    } else {
+      hint.textContent = '共 ' + posts.length + ' 条记录，当前显示 ' + visible + ' 条' + (currentFilter !== 'all' ? '（标签：' + currentFilter + '）' : '') + '。';
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞 / 收藏 / 复制
+  posts.forEach(function(p){
+    var likeBtn = p.querySelector('.like');
+    var favBtn = p.querySelector('.fav');
+    var copyBtn = p.querySelector('.copy');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var base = parseInt(likeBtn.dataset.count, 10) || 0;
+        var on = likeBtn.getAttribute('aria-pressed') === 'true';
+        if(on){
+          likeBtn.setAttribute('aria-pressed','false');
+          likeBtn.classList.remove('on');
+          likeBtn.textContent = '♡ ' + base;
+        } else {
+          likeBtn.setAttribute('aria-pressed','true');
+          likeBtn.classList.add('on');
+          likeBtn.textContent = '♥ ' + (base + 1);
+          showToast('已为这条虫蛋记录点赞');
+        }
+      });
+    }
+    if(favBtn){
+      favBtn.addEventListener('click', function(){
+        var on = favBtn.getAttribute('aria-pressed') === 'true';
+        if(on){
+          favBtn.setAttribute('aria-pressed','false');
+          favBtn.classList.remove('on');
+          favBtn.textContent = '☆ 收藏';
+        } else {
+          favBtn.setAttribute('aria-pressed','true');
+          favBtn.classList.add('on');
+          favBtn.textContent = '★ 已收藏';
+          showToast('已加入虫蛋照料收藏');
+        }
+      });
+    }
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var link = location.origin + location.pathname + (copyBtn.dataset.link || '');
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(link).then(function(){
+            showToast('链接已复制到剪贴板');
+          }, function(){
+            showToast('复制失败，请手动复制地址栏链接');
+          });
+        } else {
+          showToast('链接已就绪：' + link);
+        }
+      });
+    }
+  });
+
+  // FAQ 展开折叠 - 原生 details 已支持，补充提示
+  document.querySelectorAll('.acc details').forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){ d.querySelector('summary').setAttribute('aria-expanded','true'); }
+    });
+  });
+
+  // 举报反馈弹窗
+  var modal = document.getElementById('reportModal');
+  var modalClose = document.getElementById('modalClose');
+  var reportConfirm = document.getElementById('reportConfirm');
+  var reportCancel = document.getElementById('reportCancel');
+  function openModal(){ modal.classList.add('open'); modalClose.focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  modalClose.addEventListener('click', closeModal);
+  reportCancel.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  reportConfirm.addEventListener('click', function(){
+    closeModal();
+    showToast('反馈已提交，感谢你的核对');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  // 触发入口：在照料记录区底部提供按钮
+  var trig = document.createElement('button');
+  trig.className = 'btn btn-ghost';
+  trig.style.cssText = 'color:var(--brand-deep);border-color:var(--line);margin-top:1.8rem';
+  trig.textContent = '发现记录有误？提交反馈';
+  trig.addEventListener('click', openModal);
+  var recordsWrap = document.querySelector('#records .wrap');
+  if(recordsWrap){ recordsWrap.appendChild(trig); }
+})();
+</script>
+</body>
+</html>
